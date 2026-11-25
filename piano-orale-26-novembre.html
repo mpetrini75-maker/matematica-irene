@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matematica - Il piano per l'interrogazione di giovedì 26 novembre</title>
+<link rel="manifest" href="manifest.json">
+<script src="alert.js"></script>
+<meta name="theme-color" content="#FAF6EE">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Matematica di Irene">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .giorno{border-left:6px solid var(--accent);}
+  .quando{display:inline-block;background:var(--accent);color:#fff;border-radius:99px;
+    padding:2px 12px;font-weight:bold;font-size:0.92rem;margin-bottom:6px;}
+  .tempo-badge{display:inline-block;background:var(--giallo-soft);border-radius:99px;
+    padding:2px 12px;font-size:0.92rem;margin-left:6px;}
+  .vai{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+    border-radius:12px;padding:10px 16px;font-weight:bold;margin:4px 6px 4px 0;}
+  .vai.chiaro{background:var(--accent-soft);color:var(--accent);}
+  .fatto{display:flex;align-items:center;gap:10px;margin-top:12px;font-weight:bold;
+    color:var(--accent);cursor:pointer;font-size:1.05rem;}
+  .fatto input{width:26px;height:26px;accent-color:var(--accent);cursor:pointer;}
+  .card.done{opacity:0.6;}
+  .barra{background:var(--accent-soft);border-radius:99px;height:16px;overflow:hidden;margin:10px 0 4px;}
+  .barra div{background:var(--accent);height:100%;width:0;transition:width .3s ease;}
+  .conto{background:var(--accent-soft);border-radius:12px;padding:10px 14px;font-size:1.1rem;line-height:1.9;margin:8px 0;}
+  .gira{color:#C0392B;font-weight:bold;}
+  details{background:var(--giallo-soft);border-radius:12px;padding:10px 14px;margin:8px 0;}
+  summary{font-weight:bold;cursor:pointer;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="backbtn" href="index.html">← Indice</a>
+  <h1>🎤 Il piano per l'interrogazione di matematica</h1>
+  <p class="sub">Interrogazione (verifica orale) di giovedì 26 novembre · tre pezzi, una sera sola</p>
+
+  <div class="card">
+    <h2>📌 Come funziona</h2>
+    <p>È un'interrogazione: la prof ti chiede di <b>spiegare a voce</b>. Quindi stasera <b>parli tanto e scrivi poco</b>.</p>
+    <p>Tre pezzi da circa 15 minuti. Fra un pezzo e l'altro, 5 minuti di pausa. 🧱</p>
+    <div class="tip">🎨 <b>Il metodo:</b> leggi il pezzo, poi <b>chiudi gli occhi e dillo a voce</b> come se lo spiegassi a un'amica. Poi apri le domande della prof e rispondi a voce <b>prima</b> di guardare la risposta.</div>
+    <div class="barra"><div id="barra"></div></div>
+    <p id="conta" style="text-align:center;font-weight:bold;color:var(--accent)">0 pezzi su 3</p>
+  </div>
+
+  <div class="card">
+    <h2>📋 Cosa avete fatto in classe</h2>
+    <p>Sul registro la prof ha scritto solo "interrogazione di matematica". Gli argomenti qui sotto sono quelli delle <b>ultime lezioni</b>:</p>
+    <ul>
+      <li>18 novembre: frazioni algebriche, equazioni con le frazioni, problemi</li>
+      <li>19 novembre: matematica per l'economia, <b>il costo più conveniente (le rette)</b></li>
+      <li>23 e 24 novembre: <b>le disequazioni</b></li>
+    </ul>
+  </div>
+
+  <div class="card giorno" id="p1">
+    <span class="quando">Mercoledì 25 novembre · pezzo 1</span><span class="tempo-badge">⏱️ 15 minuti</span>
+    <h2>💧 Pezzo 1: le equazioni, il ripasso</h2>
+    <p>Le sai già: le hai studiate per la verifica del 18. Oggi solo <b>a voce</b>.</p>
+    <ol>
+      <li>Ripeti i <b>5 passi</b> delle equazioni fratte: <b>scompongo · vieto · tolgo i denominatori · risolvo · controllo</b>.</li>
+      <li>Ripeti i <b>tre tipi</b> di equazione: determinata, impossibile, indeterminata.</li>
+    </ol>
+    <details><summary>🎤 La prof chiede: "Perché nelle fratte si mettono le condizioni di esistenza?"</summary>
+      <p>Perché <b>non si può dividere per zero</b>. Se la x fa diventare zero un denominatore, quel valore è vietato. Alla fine controllo che la soluzione non sia vietata.</p></details>
+    <a class="vai" href="equazioni-fratte.html">▶ Le equazioni fratte</a>
+    <a class="vai chiaro" href="equazioni.html">⚖️ Le equazioni</a>
+    <label class="fatto"><input type="checkbox" data-giorno="p1"> Fatto!</label>
+  </div>
+
+  <div class="card giorno" id="p2">
+    <span class="quando">Mercoledì 25 novembre · pezzo 2</span><span class="tempo-badge">⏱️ 15 minuti</span>
+    <h2>💶 Pezzo 2: il costo più conveniente</h2>
+    <p>Due offerte. Quale costa meno? Ogni offerta è una <b>retta</b>:</p>
+    <div class="conto"><b>costo = parte fissa + prezzo × quantità</b><br>y = q + m · x</div>
+    <p><b>Esempio.</b> Noleggio una bici.</p>
+    <ul>
+      <li>Offerta A: <b>10 €</b> fissi + <b>2 €</b> all'ora → y = 10 + 2x</li>
+      <li>Offerta B: niente fisso, <b>4 €</b> all'ora → y = 4x</li>
+    </ul>
+    <p><b>Quando costano uguale?</b> Metto i due costi uguali e risolvo l'equazione:</p>
+    <div class="conto">10 + 2x = 4x<br>10 = 4x − 2x<br>10 = 2x<br><b>x = 5 ore</b> (tutte e due costano 20 €)</div>
+    <p>Sul grafico è il punto dove <b>le due rette si incontrano</b>. Prima di 5 ore conviene B, dopo 5 ore conviene A.</p>
+    <details><summary>🎤 La prof chiede: "Che cosa vuol dire il punto dove le rette si incontrano?"</summary>
+      <p>È la quantità per cui <b>le due offerte costano uguale</b>. Da una parte conviene un'offerta, dall'altra parte conviene l'altra.</p></details>
+    <details><summary>🎤 La prof chiede: "Nella retta, cosa sono q e m?"</summary>
+      <p><b>q</b> è la parte fissa, quella che paghi anche se usi zero. <b>m</b> è quanto costa ogni unità in più: più è grande, più la retta è ripida.</p></details>
+    <label class="fatto"><input type="checkbox" data-giorno="p2"> Fatto!</label>
+  </div>
+
+  <div class="card giorno" id="p3">
+    <span class="quando">Mercoledì 25 novembre · pezzo 3</span><span class="tempo-badge">⏱️ 15 minuti</span>
+    <h2>↔️ Pezzo 3: le disequazioni</h2>
+    <p>Una disequazione è come un'equazione, ma al posto di <b>=</b> c'è <b>&gt;</b>, <b>&lt;</b>, <b>≥</b> o <b>≤</b>. La soluzione non è un numero solo: è <b>un intervallo</b>, tanti numeri.</p>
+    <p>Si risolve <b>come un'equazione</b>, con <b>una sola regola in più</b>:</p>
+    <div class="tip">⚠️ <b>Se moltiplico o divido per un numero negativo, il verso si gira.</b> &gt; diventa &lt;, &lt; diventa &gt;.</div>
+    <p><b>Esempio 1</b></p>
+    <div class="conto">x + 4 &gt; 7<br>x &gt; 7 − 4<br><b>x &gt; 3</b> → vanno bene tutti i numeri più grandi di 3</div>
+    <p><b>Esempio 2</b></p>
+    <div class="conto">3x − 6 ≤ 9<br>3x ≤ 15<br><b>x ≤ 5</b> (divido per 3, che è positivo: il verso resta)</div>
+    <p><b>Esempio 3, quello con la trappola</b></p>
+    <div class="conto">−2x &gt; 8<br>divido per −2: <span class="gira">il verso si gira!</span><br><b>x &lt; −4</b></div>
+    <p>Prova: x = −5 → −2 · (−5) = 10, e 10 &gt; 8 ✅. Torna.</p>
+    <p><b>Il legame col pezzo 2:</b> "Quando conviene l'offerta A?" è una disequazione: 10 + 2x &lt; 4x → 10 &lt; 2x → <b>x &gt; 5</b>. Oltre le 5 ore conviene A.</p>
+    <details><summary>🎤 La prof chiede: "Che differenza c'è fra equazione e disequazione?"</summary>
+      <p>L'equazione ha il segno <b>=</b> e di solito ha una soluzione sola. La disequazione ha <b>&gt; o &lt;</b> e la soluzione è un <b>intervallo</b> di numeri.</p></details>
+    <details><summary>🎤 La prof chiede: "Quando si cambia il verso?"</summary>
+      <p>Quando <b>moltiplico o divido tutti e due i lati per un numero negativo</b>. Se sommo o sottraggo, il verso non cambia mai.</p></details>
+    <details><summary>🎤 La prof chiede: "Come si disegna la soluzione x &gt; 3?"</summary>
+      <p>Sulla retta dei numeri metto un pallino <b>vuoto</b> sul 3 (il 3 non va bene, perché c'è &gt; e non ≥) e coloro tutta la parte <b>a destra</b>. Con ≥ il pallino è <b>pieno</b>.</p></details>
+    <label class="fatto"><input type="checkbox" data-giorno="p3"> Fatto!</label>
+  </div>
+
+  <div class="card">
+    <h2>☀️ Giovedì mattina, prima dell'interrogazione</h2>
+    <p>Solo <b>5 minuti</b>: di' a voce la regola d'oro, <b>"diviso un negativo, il verso si gira"</b>, e l'esempio della bici.</p>
+    <p>Se una domanda non ti torna, parti da un esempio: <b>spiegare con un esempio vale tanto</b>. Hai fatto la tua parte. Respira. 💪</p>
+  </div>
+
+  <footer>🔗 <a href="index.html">Indice</a> · Fatto con cura per Irene 🌿</footer>
+</div><script src="app.js"></script>
+<script>
+  (function(){
+    var CHIAVE = "piano-matematica-26-novembre-fatti";
+    var fatti = {};
+    try { fatti = JSON.parse(localStorage.getItem(CHIAVE) || "{}"); } catch(e) { fatti = {}; }
+    var caselle = document.querySelectorAll("input[data-giorno]");
+    function aggiorna(){
+      var n = 0;
+      caselle.forEach(function(c){
+        var card = document.getElementById(c.dataset.giorno);
+        if(c.checked){ n++; card.classList.add("done"); } else { card.classList.remove("done"); }
+      });
+      document.getElementById("barra").style.width = (n / caselle.length * 100) + "%";
+      document.getElementById("conta").textContent = n === caselle.length
+        ? "🎉 3 pezzi su 3: sei pronta!"
+        : n + (n === 1 ? " pezzo" : " pezzi") + " su " + caselle.length;
+    }
+    caselle.forEach(function(c){
+      c.checked = !!fatti[c.dataset.giorno];
+      c.addEventListener("change", function(){
+        fatti[c.dataset.giorno] = c.checked;
+        try { localStorage.setItem(CHIAVE, JSON.stringify(fatti)); } catch(e) {}
+        aggiorna();
+      });
+    });
+    aggiorna();
+  })();
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./service-worker.js'); }
+</script>
+</body>
+</html>

@@ -1,9 +1,10 @@
-const CACHE = 'matematica-irene-v16';
+const CACHE = 'matematica-irene-v17';
 
 const ASSETS = [
   './',
   './index.html',
   './piano-matematica.html',
+  './piano-orale-26-novembre.html',
   './equazioni-fratte.html',
   './problemi-equazioni.html',
   './insiemi-numerici.html',
