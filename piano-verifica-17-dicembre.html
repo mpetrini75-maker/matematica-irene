@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matematica - Il piano per la verifica di giovedì 17 dicembre</title>
+<link rel="manifest" href="manifest.json">
+<script src="alert.js"></script>
+<meta name="theme-color" content="#FAF6EE">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Matematica di Irene">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .giorno{border-left:6px solid var(--accent);}
+  .quando{display:inline-block;background:var(--accent);color:#fff;border-radius:99px;
+    padding:2px 12px;font-weight:bold;font-size:0.92rem;margin-bottom:6px;}
+  .tempo-badge{display:inline-block;background:var(--giallo-soft);border-radius:99px;
+    padding:2px 12px;font-size:0.92rem;margin-left:6px;}
+  .vai{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
+    border-radius:12px;padding:10px 16px;font-weight:bold;margin:4px 6px 4px 0;}
+  .vai.chiaro{background:var(--accent-soft);color:var(--accent);}
+  .fatto{display:flex;align-items:center;gap:10px;margin-top:12px;font-weight:bold;
+    color:var(--accent);cursor:pointer;font-size:1.05rem;}
+  .fatto input{width:26px;height:26px;accent-color:var(--accent);cursor:pointer;}
+  .card.done{opacity:0.6;}
+  .barra{background:var(--accent-soft);border-radius:99px;height:16px;overflow:hidden;margin:10px 0 4px;}
+  .barra div{background:var(--accent);height:100%;width:0;transition:width .3s ease;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="backbtn" href="index.html">← Indice</a>
+  <h1>🎯 Il piano per la verifica di matematica</h1>
+  <p class="sub">Verifica scritta di giovedì 17 dicembre · le disequazioni</p>
+
+  <div class="card">
+    <h2>📌 Come funziona</h2>
+    <p>Sono <b>3 pomeriggi</b>: sabato, martedì e mercoledì, alle 16. Quando hai finito, metti la spunta su <b>Fatto!</b></p>
+    <div class="tip">🎨 <b>Il metodo è sempre lo stesso:</b> leggi un riquadro con papà o ascoltalo, poi rifai l'esempio <b>da sola</b> con la calcolatrice, senza guardare.</div>
+    <div class="barra"><div id="barra"></div></div>
+    <p id="conta" style="text-align:center;font-weight:bold;color:var(--accent)">0 giorni su 3</p>
+  </div>
+
+  <div class="card">
+    <h2>📋 Cosa chiede la prof</h2>
+    <p>Sul registro la prof ha scritto: <b>disequazioni, sistemi di disequazioni, studio del segno del prodotto e delle frazioni</b>. In classe avete fatto:</p>
+    <ul>
+      <li>l'introduzione alle <b>disequazioni</b></li>
+      <li>i <b>sistemi</b> di disequazioni</li>
+      <li>le disequazioni <b>frazionarie</b></li>
+    </ul>
+    <div class="tip-green">👍 Le prime disequazioni le hai già viste per l'interrogazione del 26 novembre: la regola del verso la conosci!</div>
+  </div>
+
+  <div class="card giorno" id="g1">
+    <span class="quando">Sabato 12 dicembre · 16:00</span><span class="tempo-badge">⏱️ 30 minuti</span>
+    <h2>🔁 Giorno 1: la regola d'oro e i sistemi</h2>
+    <ol>
+      <li>Riquadri da <b>1 a 3</b>: il verso che si gira, come si disegna la soluzione, il taxi.</li>
+      <li>Riquadro <b>4</b>: i sistemi, le due righe una sotto l'altra.</li>
+      <li>Prova tu: esercizi <b>1, 2 e 3</b>.</li>
+    </ol>
+    <a class="vai" href="disequazioni.html">▶ Le disequazioni</a>
+    <label class="fatto"><input type="checkbox" data-giorno="g1"> Fatto!</label>
+  </div>
+
+  <div class="card giorno" id="g2">
+    <span class="quando">Martedì 15 dicembre · 16:00</span><span class="tempo-badge">⏱️ 30 minuti</span>
+    <h2>✖️ Giorno 2: il prodotto e la frazione</h2>
+    <p><b>Prima, 3 minuti di ricordo:</b> quando si gira il verso? Dillo a voce.</p>
+    <ol>
+      <li>Riquadro <b>5</b>: la tabella dei segni del prodotto. Ricopiala su un foglio.</li>
+      <li>Riquadri <b>6 e 7</b>: la frazione, con il pallino sempre vuoto sotto.</li>
+      <li>Prova tu: esercizi <b>4 e 5</b>.</li>
+    </ol>
+    <a class="vai" href="disequazioni.html">▶ Le disequazioni</a>
+    <label class="fatto"><input type="checkbox" data-giorno="g2"> Fatto!</label>
+  </div>
+
+  <div class="card giorno" id="g3">
+    <span class="quando">Mercoledì 16 dicembre · 16:00</span><span class="tempo-badge">⏱️ 25 minuti</span>
+    <h2>☀️ Giorno 3: ripasso leggero</h2>
+    <ol>
+      <li>Ripeti a voce la <b>mappa</b> in fondo alla lezione.</li>
+      <li>Rifai i 5 esercizi di Prova tu, <b>senza</b> guardare le soluzioni. Poi controlla.</li>
+    </ol>
+    <a class="vai" href="disequazioni.html">▶ Le disequazioni</a>
+    <label class="fatto"><input type="checkbox" data-giorno="g3"> Fatto!</label>
+  </div>
+
+  <div class="card">
+    <h2>☀️ Giovedì mattina, prima della verifica</h2>
+    <p>Solo <b>10 minuti</b>: riguarda la mappa. Porta la <b>calcolatrice</b>.</p>
+    <p>Sai già fare le equazioni: le disequazioni sono quasi uguali. Parti dagli esercizi più facili. 💪</p>
+  </div>
+
+  <footer>🔗 <a href="index.html">Indice</a> · Fatto con cura per Irene 🌿</footer>
+</div><script src="app.js"></script>
+<script>
+  (function(){
+    var CHIAVE = "piano-matematica-17-dicembre-fatti";
+    var fatti = {};
+    try { fatti = JSON.parse(localStorage.getItem(CHIAVE) || "{}"); } catch(e) { fatti = {}; }
+    var caselle = document.querySelectorAll("input[data-giorno]");
+    function aggiorna(){
+      var n = 0;
+      caselle.forEach(function(c){
+        var card = document.getElementById(c.dataset.giorno);
+        if(c.checked){ n++; card.classList.add("done"); } else { card.classList.remove("done"); }
+      });
+      document.getElementById("barra").style.width = (n / caselle.length * 100) + "%";
+      document.getElementById("conta").textContent = n === caselle.length
+        ? "🎉 3 giorni su 3: sei pronta!"
+        : n + (n === 1 ? " giorno" : " giorni") + " su " + caselle.length;
+    }
+    caselle.forEach(function(c){
+      c.checked = !!fatti[c.dataset.giorno];
+      c.addEventListener("change", function(){
+        fatti[c.dataset.giorno] = c.checked;
+        try { localStorage.setItem(CHIAVE, JSON.stringify(fatti)); } catch(e) {}
+        aggiorna();
+      });
+    });
+    aggiorna();
+  })();
+  if ('serviceWorker' in navigator) { navigator.serviceWorker.register('./service-worker.js'); }
+</script>
+</body>
+</html>
